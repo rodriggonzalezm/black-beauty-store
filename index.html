@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#160d12" />
+  <meta name="description" content="Black Beauty — lencería y esenciales que celebran tu versión más auténtica. Neuquén Capital." />
+  <title>Black Beauty — Lencería & esenciales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">ENTREGA INMEDIATA EN NEUQUÉN CAPITAL <span>✦</span> EFECTIVO · TRANSFERENCIA · TARJETAS</div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Black Beauty, inicio"><span>Black</span> Beauty <b>🍒</b></a>
+    <nav><a href="#coleccion">Colección</a><a href="#esencia">Nuestra esencia</a><a href="https://www.instagram.com/blackbeauty.lg" target="_blank">Instagram</a></nav>
+    <button class="cart-button" id="cartButton" aria-label="Abrir carrito">BOLSA <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">LENCERÍA · NEUQUÉN</p>
+        <h1>Sentite <em>increíble.</em><br>Todos los días.</h1>
+        <p class="lead">Piezas lindas, cómodas y elegidas para vos. Porque lo que llevás debajo también puede cambiar cómo caminás por el mundo.</p>
+        <a class="primary-button" href="#coleccion">DESCUBRIR LA COLECCIÓN <span>→</span></a>
+        <div class="hero-note"><span>♡</span><p><strong>Bueno. Bonito. Y accesible.</strong><br>Selección curada con entrega inmediata.</p></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame"><img src="assets/conjunto-floral.jpg" alt="Conjunto de lencería floral de Black Beauty"></div>
+        <div class="stamp">BLACK BEAUTY<br><span>✦</span><br>NEUQUÉN</div>
+        <p class="vertical-copy">SUAVE · FEMENINO · TUYO</p>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div><span>01</span><h3>Elegí</h3><p>Sumá tus favoritos y seleccioná talle.</p></div>
+      <div><span>02</span><h3>Coordiná</h3><p>Finalizá el pedido directo por WhatsApp.</p></div>
+      <div><span>03</span><h3>Disfrutá</h3><p>Recibí en Neuquén o coordiná el retiro.</p></div>
+    </section>
+
+    <section class="shop" id="coleccion">
+      <div class="section-heading">
+        <div><p class="eyebrow">ELEGIDOS PARA VOS</p><h2>La colección</h2></div>
+        <p>Texturas suaves, encaje y básicos que acompañan tu ritmo.</p>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="editorial" id="esencia">
+      <div class="editorial-photo"><img src="assets/babydoll.jpg" alt="Baby doll de Black Beauty"></div>
+      <div class="editorial-copy">
+        <p class="eyebrow">NUESTRA ESENCIA</p>
+        <h2>No es sólo lencería.<br><em>Es cómo te hace sentir.</em></h2>
+        <p>Black Beauty nació para acercarte piezas que combinan actitud, comodidad y un precio real. Sin reglas, sin talles imposibles, sin esperar una ocasión especial.</p>
+        <a href="https://www.instagram.com/blackbeauty.lg" target="_blank">CONOCENOS EN INSTAGRAM <span>↗</span></a>
+      </div>
+      <div class="editorial-quote">“Tu mejor versión<br>empieza por vos.”</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span>Black</span> Beauty <b>🍒</b></div>
+    <div><strong>ENCONTRANOS</strong><p>Neuquén Capital · Argentina</p><a href="https://www.instagram.com/blackbeauty.lg" target="_blank">@blackbeauty.lg</a></div>
+    <div><strong>COMPRÁ TRANQUILA</strong><p>Entrega inmediata</p><p>Efectivo · Transferencia · Tarjetas</p></div>
+    <p class="copyright">© 2026 BLACK BEAUTY</p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow">TU SELECCIÓN</p><h2>Mi bolsa <span id="cartTitleCount">(0)</span></h2></div><button id="closeCart" aria-label="Cerrar carrito">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><h3>Tu bolsa está esperando</h3><p>Descubrí piezas que te hagan sentir increíble.</p><button id="continueShopping">VER COLECCIÓN</button></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="subtotal"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+      <p>El envío se coordina por WhatsApp.</p>
+      <button class="whatsapp" id="checkout"><span>◉</span> FINALIZAR POR WHATSAPP</button>
+      <small>Te llevamos a WhatsApp con tu pedido listo para enviar.</small>
+    </div>
+  </aside>
+  <div class="toast" id="toast">Agregado a tu bolsa <span>✓</span></div>
+  <script src="app.js"></script>
+</body>
+</html>
